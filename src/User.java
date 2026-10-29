@@ -1,4 +1,4 @@
-public class User implements Nameable, Informable {
+public class User implements Nameable, Displayable {
     private String name;
     private String phone;
     private String email;

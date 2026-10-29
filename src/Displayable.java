@@ -1,3 +1,3 @@
-public interface Informable {
+public interface Displayable {
     public abstract void showInfo();
 }

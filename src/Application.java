@@ -1,4 +1,4 @@
-public class Application implements Nameable, Informable {
+public class Application implements Nameable, Displayable {
     private String userName;
     private String animalName;
     private String applicationType;

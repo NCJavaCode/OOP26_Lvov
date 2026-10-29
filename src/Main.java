@@ -1,4 +1,4 @@
-public class Class {
+public class Main {
     public static void main(String[] args) {
         Application application1 = Application.createApplication("Олексій", "Белла");
         Application application2 = Application.createApplication("Оксана", "Мурчик",
