@@ -13,5 +13,12 @@ public class Main {
         animal2.showInfo();
         animal2.showRecommendations();
         animal3.showRecommendations();
+
+        Animal animal4 = AnimalFactory.createAnimal("Кіт", "Пушок", 2, "Білий");
+        Animal animal5 = AnimalFactory.createAnimal("Собака", "Ральф", 3, "Лабрадор");
+        Animal animal6 = AnimalFactory.createAnimal("Кролик", "Димок", 1, "false");
+        animal4.showInfo();
+        animal5.showInfo();
+        animal6.showInfo();
     }
 }
