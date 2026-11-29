@@ -20,5 +20,11 @@ public class Main {
         animal4.showInfo();
         animal5.showInfo();
         animal6.showInfo();
+
+        AnimalCatalog catalog = AnimalCatalog.getInstance();
+        catalog.addAnimal(animal1);
+        catalog.addAnimal(animal2);
+        catalog.addAnimal(animal3);
+        catalog.showAnimals();
     }
 }
