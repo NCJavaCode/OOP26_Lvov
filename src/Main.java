@@ -26,5 +26,10 @@ public class Main {
         catalog.addAnimal(animal2);
         catalog.addAnimal(animal3);
         catalog.showAnimals();
+
+        Service loggingService = new LoggingServiceWrapper(new SimpleService());
+        loggingService.addAnimal(animal4);
+        loggingService.showAnimals();
+        loggingService.removeAnimal("Рекс");
     }
 }
